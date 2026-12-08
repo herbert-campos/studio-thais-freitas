@@ -1,0 +1,4 @@
+# Studio Thais Freitas — projeto Supabase NOVO do Studio Thais Freitas (projeto próprio, não reutilizar o de outro salão).
+# TODO: substituir pelo project_id do projeto criado para o Studio Thais Freitas
+# após `supabase link` / criação do projeto no dashboard.
+project_id = "studio-thais-freitas"
